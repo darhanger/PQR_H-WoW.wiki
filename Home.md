@@ -1,1 +1,1 @@
-# Welcome to the PQRotation for Heroes WoW wiki!
+## Welcome to the PQRotation for Heroes WoW wiki!
