@@ -1,6 +1,4 @@
-## Help me as a developer
-
-### I'm acept:
+### Help me as a developer. I'm acept:
 
 **IM NOT acept Paypal because I'm from Ukraine. I can not receive money or transfer to a card**
 
