@@ -1,3 +1,10 @@
+# HWoW PQR 1.0.9.3
++ **More cleanup**;
++ **Fix Druid profiles**;
++ **Add racical spells**;
++ **Testing new totems logic and Horn of Winter logic**;
+<br>
+
 # HWoW PQR 1.0.9.2
 + **Cleanup**;
 <br>
