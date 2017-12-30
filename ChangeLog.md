@@ -1,3 +1,19 @@
+# HWoW PQR 1.0.9.5.1
++ **Revorked Shaman Heal profile**;
++ **Fix some errors**;
++ **Correction grammatical errors**;
+<br>
+
+# HWoW PQR 1.0.9.5
++ **Fix some bugs**;
+<br>
+
+# HWoW PQR 1.0.9.4
++ **Released Priest Heal profile**;
+   + Need more time for testing
++ **More improvements**;
+<br>
+
 # HWoW PQR 1.0.9.3
 + **More cleanup**;
 + **Fix Druid profiles**;
