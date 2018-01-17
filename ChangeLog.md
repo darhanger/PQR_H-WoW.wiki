@@ -1,3 +1,13 @@
+# HWoW PQR 1.0.9.5.3
++ **Some changes for new server update**;
+<br>
+
+# HWoW PQR 1.0.9.5.2
++ **Improve performance**; 
++ **Make some addition for future**;
++ **Testing some PvP futures**;
+<br>
+
 # HWoW PQR 1.0.9.5.1
 + **Revorked Shaman Heal profile**;
 + **Fix some errors**;
