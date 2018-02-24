@@ -1,3 +1,8 @@
+# HWoW PQR 1.0.9.5.4
+- More improvements;
+- Warrior Arms test profile;
+<br>
+
 # HWoW PQR 1.0.9.5.3
 + **Some changes for new server update**;
 <br>
