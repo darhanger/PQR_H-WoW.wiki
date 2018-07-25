@@ -116,6 +116,12 @@
       + Hold Left Shift for use **Rain of Fire**;
       + Hold Left Alt for use **Shadowfury**;
       + Hold Right Alt for use **Seed of Corruption**;
++ **HWoW_PvE_DPS(CG)**
+    + Same like PvE DPS but use Shadow Bolt;
+    + Specific commands:
+      + Hold Left Shift for use **Rain of Fire**;
+      + Hold Left Alt for use **Shadowfury**;
+      + Hold Right Alt for use **Seed of Corruption**;
 + **HWoW_PvE_DPS-No-Pet** (For situation without pet)
     + Specific commands:
       + Hold Left Shift for use **Rain of Fire**;
