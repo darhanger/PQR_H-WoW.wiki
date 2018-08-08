@@ -1,7 +1,8 @@
 # HWoW PQR 1.1.2
 + **Fully update for [Server Revamp part 1](https://forum.heroes-wow.com/threads/3599-Unlimited-Revamp-(Part-1))**;
 + All cripts have correct scpec names;
-+ Revorked Warlock profile, add new AOE mode;
++ Revorked Warlock profile;
+   + Аdd new AOE mode;
 + Add Vigilance script for Warrior Proto profile;
    + Vigilance auotomatic use on Healer in your raid/party;
 <br>
