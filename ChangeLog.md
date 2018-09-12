@@ -1,4 +1,4 @@
-# HWoW PQR 1.1.2
+# HWoW PQR 1.1.3
 + More improvements;
 + Cleanup;
 + Hunter:
