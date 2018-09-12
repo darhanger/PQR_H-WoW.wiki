@@ -1,4 +1,11 @@
 # HWoW PQR 1.1.2
++ More improvements;
++ Cleanup;
++ Hunter:
+   + Hold Left Alt for change Multi-Shot and Aimed Shot;
++ Add auto buff Donor Buff / Voter Buff or Blessing of Kings;
+
+# HWoW PQR 1.1.2
 + **Fully update for [Server Revamp part 1](https://forum.heroes-wow.com/threads/3599-Unlimited-Revamp-(Part-1))**;
 + All cripts have correct scpec names;
 + Revorked Warlock profile;
