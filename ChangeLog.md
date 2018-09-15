@@ -1,9 +1,18 @@
+# HWoW PQR 1.1.4
++ Full rework Warrior profiles;
+   + Arms profile work pretty good in PvP;
++ Change AoE mode in all profiles;
++ Add interrupt engine to all classes;
++ I started work on the redesign profiles engine;
+<br>
+
 # HWoW PQR 1.1.3
 + More improvements;
 + Cleanup;
 + Hunter:
    + Hold Left Alt for change Multi-Shot and Aimed Shot;
 + Add auto buff Donor Buff / Voter Buff or Blessing of Kings;
+<br>
 
 # HWoW PQR 1.1.2
 + **Fully update for [Server Revamp part 1](https://forum.heroes-wow.com/threads/3599-Unlimited-Revamp-(Part-1))**;
