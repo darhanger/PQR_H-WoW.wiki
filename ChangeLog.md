@@ -1,3 +1,22 @@
+# HWoW PQR 1.1.5 (Final)
+**Finally, I can proudly say that this is the latest LARGE update of these profiles. They are fully compatible with [Heroes WoW](https://heroes-wow.com/) and any other fun 255 lvl servers.**
+
++ Added Custom Function for all profiles;
++ Added Interrupt Engine + Spells for all profiles who can interrupt;
++ Major changes in code;
++ Added range check for all classes;
++ **Now profiles compatible with all local client languages**;
++ **Rewritten Hunter profile - its up DPS by 12%**;
+   + **Specific commands**:
+     + Press Left Shift for use Volley;
+     + **Press Left Alt for change Aimeid Shot / Multi-Shot**;
+     + Focus Tank for use Misdirection;
++ **Rewritten Rogue profile - its up DPS by**;
+   + **Specific commands**:
+     + **Press Left Shift for use Fan of Knives AOE mode**;
+     + Focus Tank for use Tricks of The Trade;
+<br>
+
 # HWoW PQR 1.1.4
 + Full rework Warrior profiles;
    + Arms profile work pretty good in PvP;
