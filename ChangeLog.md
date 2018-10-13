@@ -6,7 +6,7 @@
 + Major changes in code;
 + Added range check for all classes;
 + **Now profiles compatible with all local client languages**;
-+ **Rewritten Hunter profile - its up DPS by 12%**;
++ **Rewritten Hunter profile - its up DPS by 12% (Compare with HWoW PQR 1.1.3)**;
    + **Specific commands**:
      + Press Left Shift for use Volley;
      + **Press Left Alt for change Aimeid Shot / Multi-Shot**;
