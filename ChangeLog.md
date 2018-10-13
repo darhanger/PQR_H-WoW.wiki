@@ -1,4 +1,4 @@
-# HWoW PQR 1.1.5 (Final)
+# HWoW PQR 1.1.4 (Final)
 **Finally, I can proudly say that this is the latest LARGE update of these profiles. They are fully compatible with [Heroes WoW](https://heroes-wow.com/) and any other fun 255 lvl servers.**
 
 + Added Custom Function for all profiles;
@@ -17,14 +17,6 @@
      + Focus Tank for use Tricks of The Trade;
 + **Rewritten Warrior profiles - its up DPS by 7% (Compared with HWoW PQR 1.1.3)**;
 
-<br>
-
-# HWoW PQR 1.1.4
-+ Full rework Warrior profiles;
-   + Arms profile work pretty good in PvP;
-+ Change AoE mode in all profiles;
-+ Add interrupt engine to all classes;
-+ I started work on the redesign profiles engine;
 <br>
 
 # HWoW PQR 1.1.3
