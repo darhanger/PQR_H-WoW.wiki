@@ -7,16 +7,23 @@
 + Added range check for all classes;
 + **Now profiles compatible with all local client languages**;
 + **Rewritten Hunter profile - its up DPS by 12% (Compared with HWoW PQR 1.1.3)**;
-   + **Specific commands**:
+   + **NEW Specific commands**:
      + Press Left Shift for use Volley;
      + **Press Left Alt for change Aimeid Shot / Multi-Shot**;
      + Focus Tank for use Misdirection;
-+ **Rewritten Rogue profile - its up DPS by**;
-   + **Specific commands**:
-     + **Press Left Shift for use Fan of Knives AOE mode**;
++ **Rewritten Rogue profile - its up DPS by 13% (Compared with HWoW PQR 1.1.3)**;
+   + **NEW Specific commands**:
+     + **Press Right Alt for enabled/disabled Single and AoE mode**;
+     + **Press Right Shift for enabled/disabled Opender: Steath → Premeditation → Shadowstep → Garrote**;
      + Focus Tank for use Tricks of The Trade;
 + **Rewritten Warrior profiles - its up DPS by 7% (Compared with HWoW PQR 1.1.3)**;
-
+   + Writed Arms PvP profiles - its simple and just for fun;
+   + AOE Profile deleted;
+   + **DPS Profile Specific commands**:
+     + **Press Left Alt for change Single and AOE mode**;
+  + **Proto Specific commands**:
+     + **Press Left Alt for change Single and AOE mode**;
+     + Vigilance use automatically on Healers in your group/raid;
 <br>
 
 # HWoW PQR 1.1.3
