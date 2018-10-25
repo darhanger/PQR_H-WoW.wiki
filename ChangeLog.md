@@ -24,6 +24,7 @@
   + **Proto Specific commands**:
      + **Press Left Alt for change Single and AOE mode**;
      + Vigilance use automatically on Healers in your group/raid;
++ **Rewritten Warlock profiles - its up DPS by 5% (Compared with HWoW PQR 1.1.3)**;
 <br>
 
 # HWoW PQR 1.1.3
