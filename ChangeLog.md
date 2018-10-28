@@ -15,7 +15,7 @@
    + **Look NEW Specific commands on PQR Menu**:
 ---
 + _**Rewritten Warrior profiles - its up DPS by 7% (Compared with HWoW PQR 1.1.3)**_;
-   + Writed Arms PvP profiles - its simple and just for fun/test;
+   + `Writed Arms PvP profiles - its simple and just for fun/test`;
    + ~~AOE Profile~~ deleted;
    + **Look NEW Specific commands on PQR Menu**:
 ---
