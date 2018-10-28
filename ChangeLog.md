@@ -2,10 +2,12 @@
 **Finally, I can proudly say that this is the latest LARGE update of these profiles. They are fully compatible with [Heroes WoW](https://heroes-wow.com/) and any other fun 255 lvl servers.**
 
 + Added Custom Function for all profiles;
++ Added Lots custom "engines" for all profiles;
 + Added Interrupt Engine + Spells for all profiles who can interrupt;
 + Major changes in code;
 + Added range check for all classes;
 + **Now profiles compatible with all local client languages**;
+[spoiler]
 + **Rewritten Hunter profile - its up DPS by 12% (Compared with HWoW PQR 1.1.3)**;
    + **NEW Specific commands**:
      + Press Left Shift for use Volley;
@@ -25,6 +27,7 @@
      + **Press Left Alt for change Single and AOE mode**;
      + Vigilance use automatically on Healers in your group/raid;
 + **Rewritten Warlock profiles - its up DPS by 5% (Compared with HWoW PQR 1.1.3)**;
+[/spoiler]
 <br>
 
 # HWoW PQR 1.1.3
