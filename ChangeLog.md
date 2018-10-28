@@ -7,27 +7,29 @@
 + Major changes in code;
 + Added range check for all classes;
 + **Now profiles compatible with all local client languages**;
-[spoiler]
-+ **Rewritten Hunter profile - its up DPS by 12% (Compared with HWoW PQR 1.1.3)**;
-   + **NEW Specific commands**:
-     + Press Left Shift for use Volley;
-     + **Press Left Alt for change Aimeid Shot / Multi-Shot**;
-     + Focus Tank for use Misdirection;
-+ **Rewritten Rogue profile - its up DPS by 13% (Compared with HWoW PQR 1.1.3)**;
-   + **NEW Specific commands**:
-     + **Press Right Alt for enabled/disabled Single and AoE mode**;
-     + **Press Right Shift for enabled/disabled Opender: Steath → Premeditation → Shadowstep → Garrote**;
-     + Focus Tank for use Tricks of The Trade;
-+ **Rewritten Warrior profiles - its up DPS by 7% (Compared with HWoW PQR 1.1.3)**;
-   + Writed Arms PvP profiles - its simple and just for fun;
-   + AOE Profile deleted;
-   + **DPS Profile Specific commands**:
-     + **Press Left Alt for change Single and AOE mode**;
-  + **Proto Specific commands**:
-     + **Press Left Alt for change Single and AOE mode**;
-     + Vigilance use automatically on Healers in your group/raid;
-+ **Rewritten Warlock profiles - its up DPS by 5% (Compared with HWoW PQR 1.1.3)**;
-[/spoiler]
+---
++ _**Rewritten Hunter profile - its up DPS by 12% (Compared with HWoW PQR 1.1.3)**_;
+   + **Look NEW Specific commands on PQR Menu**:
+---
++ _**Rewritten Rogue profile - its up DPS by 13% (Compared with HWoW PQR 1.1.3)**_;
+   + **Look NEW Specific commands on PQR Menu**:
+---
++ _**Rewritten Warrior profiles - its up DPS by 7% (Compared with HWoW PQR 1.1.3)**_;
+   + Writed Arms PvP profiles - its simple and just for fun/test;
+   + ~~AOE Profile~~ deleted;
+   + **Look NEW Specific commands on PQR Menu**:
+---
++ _**Rewritten Warlock profiles - its up DPS by 5% (Compared with HWoW PQR 1.1.3)**_;
+   + **Look NEW Specific commands on PQR Menu**:
+---
++ _**Rewritten Death Knight profiles - its up DPS by 5% and survival by 10% (Compared with HWoW PQR 1.1.3)**_;
+   + **Look NEW Specific commands on PQR Menu**:
+---
++ _**Rewritten Mage profiles - its up DPS by 5% (Compared with HWoW PQR 1.1.3)**_;
+   + `Writed Frost Fun/Test profil - its simple and just for fun/test`;
+   + `Writed Arcane Fun/Test profil - its simple and just for fun/test`;
+   + **Look NEW Specific commands on PQR Menu**:
+---
 <br>
 
 # HWoW PQR 1.1.3
