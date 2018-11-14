@@ -30,6 +30,11 @@
    + `Writed Arcane Fun/Test profil - its simple and just for fun/test`;
    + **Look NEW Specific commands on PQR Menu**:
 ---
++ _**Rewritten Paladin profiles**_;
+   + **Look NEW Specific commands on PQR Menu**:
+   + ~~AOE Profile~~ deleted;
+   + DPS UP by 5% and survival by 10% (Compared with HWoW PQR 1.1.3);
+
 <br>
 
 # HWoW PQR 1.1.3
