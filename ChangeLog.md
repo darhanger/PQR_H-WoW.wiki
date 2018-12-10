@@ -1,3 +1,11 @@
+# HWoW PQR 1.1.4.1
++ Add [Discord Chanel](https://discord.gg/zayx7p9);
++ Completely done Druid profiles;
++ Small Additions to Warlock profiles;
++ Small changes in Rogue profiles;
++ Add Draenei and Dwarf Racial spells to table;
+<br>
+
 # HWoW PQR 1.1.4 (Final)
 **Finally, I can proudly say that this is the latest LARGE update of these profiles. They are fully compatible with [Heroes WoW](https://heroes-wow.com/) and any other fun 255 lvl servers.**
 
