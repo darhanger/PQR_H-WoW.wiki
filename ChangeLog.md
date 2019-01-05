@@ -1,4 +1,11 @@
 # HWoW PQR 1.1.4.1
++ Change Tree of Life script and fix it;
++ Add Undead Racial in all class tables for PvP;
++ Small Warlock changes;
++ Add Elixir of Empowerment & Lesser Flask of Resistance and make class cheking for using dat items;
+<br>
+
+# HWoW PQR 1.1.4.1
 + Add [Discord Chanel](https://discord.gg/zayx7p9);
 + Completely done Druid profiles;
 + Small Additions to Warlock profiles;
