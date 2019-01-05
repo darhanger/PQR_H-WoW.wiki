@@ -1,4 +1,4 @@
-# HWoW PQR 1.1.4.1
+# HWoW PQR 1.1.4.2
 + Change Tree of Life script and fix it;
 + Add Undead Racial in all class tables for PvP;
 + Small Warlock changes;
