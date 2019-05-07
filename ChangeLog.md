@@ -3,7 +3,9 @@
    + Added Sunder Armor spell to spell table and combat routine;
 + Druid:
    + Heal Profile: some additional changes for better healing;
+   + Heal Profile: fix problem with targeting enemy target for healing;
    + Feral Cat Profile: make changes for better dps on boss;
+   + Changes 
 <br>
 
 # HWoW PQR 1.1.4.2 (Final)
