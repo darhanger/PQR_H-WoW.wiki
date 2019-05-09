@@ -1,27 +1,27 @@
 # HWoW PQR 1.1.4.3 (Final)
-+ Druid:
++ **Druid**:
    + Healing Profile: some additional changes for better healing; Better healing on moving situations;
    + Healing Profile: fix problem with targeting enemy target for healing;
    + Feral Cat Profile: make changes for better dps on boss;
    + Balance: now profile use Moonfire when you moving;
    + Changed the buff logic that required items to be used;
-+ Hunter:
++ **Hunter**:
    + Fix AoE mode (switch between Aimed Shot and Multishot);
-+ Mage:
++ **Mage**:
    + Now DPS profile use Fire blast when you moving;
-+ Paladin:
++ **Paladin**:
    + Healing Profile: fix problem with targeting enemy target for healing;
    + Healing Profile: fix problem with focus target to continue action in rotation;
-+ Priest:
++ **Priest**:
    + Healing Profile: some additional changes for better healing; Better healing on moving situations;
    + Healing Profile: fix problem with targeting enemy target for healing;
    + Changed the buff logic that required items to be used;
-+ Rogue:
++ **Rogue**:
    + Fix AoE mode;
-+ Warlock:
++ **Warlock**:
    + Changed the logic of spells that create objects and which were created using Soul Shard;
    + Now DPS profile use Shadowburne when you moving;
-+ Warrior:
++ **Warrior**:
    + Added Sunder Armor spell to spell table and combat routine;
 <br>
 
