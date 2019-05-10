@@ -1,21 +1,24 @@
-# HWoW PQR 1.1.4.3 (Final)
+# HWoW PQR 1.1.5 (Final)
 + **Druid**:
-   + Healing Profile: some additional changes for better healing; Better healing on moving situations;
-   + Healing Profile: fix problem with targeting enemy target for healing;
-   + Feral Cat Profile: make changes for better dps on boss;
-   + Balance: now profile use Moonfire when you moving;
+   + **Healing Profile**: some additional changes for better healing; Better healing on moving situations;
+   + **Healing Profile**: fix problem with targeting enemy target for healing;
+   + **Feral Cat Profile**: make changes for better dps on boss;
+   + **Balance**: now profile use Moonfire when you moving;
    + Changed the buff logic that required items to be used;
+   + Add Auto Raid/Party Buff function;
 + **Hunter**:
    + Fix AoE mode (switch between Aimed Shot and Multishot);
 + **Mage**:
    + Now DPS profile use Fire blast when you moving;
+   + Add Auto Raid/Party Buff function;
 + **Paladin**:
-   + Healing Profile: fix problem with targeting enemy target for healing;
-   + Healing Profile: fix problem with focus target to continue action in rotation;
+   + **Healing Profile**: fix problem with targeting enemy target for healing;
+   + **Healing Profile**: fix problem with focus target to continue action in rotation;
 + **Priest**:
-   + Healing Profile: some additional changes for better healing; Better healing on moving situations;
-   + Healing Profile: fix problem with targeting enemy target for healing;
+   + **Healing Profile**: some additional changes for better healing; Better healing on moving situations;
+   + **Healing Profile**: fix problem with targeting enemy target for healing;
    + Changed the buff logic that required items to be used;
+   + Add Auto Raid/Party Buff function;
 + **Rogue**:
    + Fix AoE mode;
 + **Warlock**:
