@@ -25,7 +25,7 @@
    + Added Sunder Armor spell to spell table and combat routine;
 <br>
 
-# HWoW PQR 1.1.4.2 (Final)
+# HWoW PQR 1.1.4.2
 + Change Tree of Life script and fix it;
 + Add Undead Racial in all class tables for PvP;
 + Small Warlock changes;
@@ -40,7 +40,7 @@
 + Add Draenei and Dwarf Racial spells to table;
 <br>
 
-# HWoW PQR 1.1.4 (Final)
+# HWoW PQR 1.1.4 
 **Finally, I can proudly say that this is the latest LARGE update of these profiles. They are fully compatible with [Heroes WoW](https://heroes-wow.com/) and any other fun 255 lvl servers.**
 
 + Added Custom Function for all profiles;
