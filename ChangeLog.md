@@ -14,6 +14,7 @@
 + **Paladin**:
    + **Healing Profile**: fix problem with targeting enemy target for healing;
    + **Healing Profile**: fix problem with focus target to continue action in rotation;
+   + Now Retri and Healing profile cancel buff Righteous Fury;
 + **Priest**:
    + **Healing Profile**: some additional changes for better healing; Better healing on moving situations;
    + **Healing Profile**: fix problem with targeting enemy target for healing;
