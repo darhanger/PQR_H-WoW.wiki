@@ -1,4 +1,5 @@
 # HWoW PQR 1.1.5 (Final)
++ Now all profiles use Drums of the Wild only for Resist buff;
 + **Druid**:
    + **Healing Profile**: some additional changes for better healing; Better healing on moving situations;
    + **Healing Profile**: fix problem with targeting enemy target for healing;
@@ -25,6 +26,7 @@
 + **Warlock**:
    + Changed the logic of spells that create objects and which were created using Soul Shard;
    + Now DPS profile use Shadowburne when you moving;
+   + Added **Endgame Routine** - for endgame warlocks with >85k haste;
 + **Warrior**:
    + Added Sunder Armor spell to spell table and combat routine;
 <br>
