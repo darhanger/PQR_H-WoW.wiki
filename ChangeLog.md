@@ -1,5 +1,7 @@
 # HWoW PQR 1.1.5 (Final)
-+ Now all profiles use Drums of the Wild only for Resist buff;
++ Now all profiles use Drums of the Wild only for Resist buff; (But not Druid)
++ Change Buff sripts for all classes;
+# Class Changes:
 + **Druid**:
    + **Healing Profile**: some additional changes for better healing; Better healing on moving situations;
    + **Healing Profile**: fix problem with targeting enemy target for healing;
@@ -29,14 +31,14 @@
    + Added **Endgame Routine** - for endgame warlocks with >85k haste;
 + **Warrior**:
    + Added Sunder Armor spell to spell table and combat routine;
-<br>
+-----
 
 # HWoW PQR 1.1.4.2
 + Change Tree of Life script and fix it;
 + Add Undead Racial in all class tables for PvP;
 + Small Warlock changes;
 + Add Elixir of Empowerment & Lesser Flask of Resistance and make class cheking for using dat items;
-<br>
+-----
 
 # HWoW PQR 1.1.4.1
 + Add [Discord Chanel](https://discord.gg/zayx7p9);
@@ -44,7 +46,7 @@
 + Small Additions to Warlock profiles;
 + Small changes in Rogue profiles;
 + Add Draenei and Dwarf Racial spells to table;
-<br>
+-----
 
 # HWoW PQR 1.1.4 
 **Finally, I can proudly say that this is the latest LARGE update of these profiles. They are fully compatible with [Heroes WoW](https://heroes-wow.com/) and any other fun 255 lvl servers.**
@@ -86,7 +88,7 @@
 + _**Rewritten Priest profiles**_;
    + **Look NEW Specific commands on PQR Menu**:
    + DPS UP by 25% and healing by 10% (Compared with HWoW PQR 1.1.3)
-<br>
+-----
 
 # HWoW PQR 1.1.3
 + More improvements;
@@ -94,7 +96,7 @@
 + Hunter:
    + Hold Left Alt for change Multi-Shot and Aimed Shot;
 + Add auto buff Donor Buff / Voter Buff or Blessing of Kings;
-<br>
+-----
 
 # HWoW PQR 1.1.2
 + **Fully update for [Server Revamp part 1](https://forum.heroes-wow.com/threads/3599-Unlimited-Revamp-(Part-1))**;
@@ -103,63 +105,63 @@
    + Аdd new AOE mode;
 + Add Vigilance script for Warrior Proto profile;
    + Vigilance auotomatic use on Healer in your raid/party;
-<br>
+-----
 
 # HWoW PQR 1.1.1
 + Add autotarget script;
 + Minor improvements;
-<br>
+-----
 
 # HWoW PQR 1.1
 - More improvements;
-<br>
+-----
 
 # HWoW PQR 1.0.9.5.4
 + More improvements;
 + Warrior Arms test profile;
-<br>
+-----
 
 # HWoW PQR 1.0.9.5.3
 + **Some changes for new server update**;
-<br>
+-----
 
 # HWoW PQR 1.0.9.5.2
 + **Improve performance**; 
 + **Make some addition for future**;
 + **Testing some PvP futures**;
-<br>
+-----
 
 # HWoW PQR 1.0.9.5.1
 + **Revorked Shaman Heal profile**;
 + **Fix some errors**;
 + **Correction grammatical errors**;
-<br>
+-----
 
 # HWoW PQR 1.0.9.5
 + **Fix some bugs**;
-<br>
+-----
 
 # HWoW PQR 1.0.9.4
 + **Released Priest Heal profile**;
    + Need more time for testing
 + **More improvements**;
-<br>
+-----
 
 # HWoW PQR 1.0.9.3
 + **More cleanup**;
 + **Fix Druid profiles**;
 + **Add racical spells**;
 + **Testing new totems logic and Horn of Winter logic**;
-<br>
+-----
 
 # HWoW PQR 1.0.9.2
 + **Cleanup**;
-<br>
+-----
 
 # HWoW PQR 1.0.9.1
 + **First part of Priest Profiles**; 
 + **Shaman Profiles imrovments**;
-<br>
+-----
 
 # HWoW PQR 1.0.9
 + **Released Shaman Profiles**;
@@ -170,11 +172,11 @@
       + Focus target to use Earth Shield;
 + **All profiles correct to ONE code "style"**;
 + **Improve DK, Hunter, Paladin and Warlock Profiles**;
-<br>
+-----
 
 # HWoW PQR 1.0.8.1
 + **Improve Profile usability**;
-<br>
+-----
 
 # HWoW PQR 1.0.8
 + **Released Warrior Proto Profile**;
@@ -182,7 +184,7 @@
     + Hold Left Shift for use Bladestorm
     + Hold Left Alt for use Thunder Clap
 + **Improve Druid Tank Profile**;
-<br>
+-----
 
 # HWoW PQR 1.0.7 and 1.0.7.1
 + **Released Mage Profile**;
@@ -192,7 +194,7 @@
 + **Correction grammatical errors**;
 + **Fix Lay of Hands (Paladin Profiles)**;
 + **Hunter Profile - Focus tank in target to autouse Misdirection**;
-<br>
+-----
 
 # HWoW PQR 1.0.6
 + **Released Paladin Profiles**;
@@ -204,7 +206,7 @@
     + Hold Left Alt for use Consecration
   + Holly - Specific Function:
      + Focus target to use Beacon of Light + Sacred Shield (Best on Tank)
-<br>
+-----
 
 # HWoW PQR 1.0.5.2
 + **More improvements for future**;
@@ -213,14 +215,14 @@
     + Metamophosis: Immolation Aura;
     + Metamophosis: Shadow Cleave;
     + Metamophosis: Demon Charge;
-<br>
+-----
 
 # HWoW PQR 1.0.5.1
 + **Released Druid Bear Profile**;
   + Specific commands:
     + Hold Left Shift for use Swipe;
     + Hold Left Alt for use Bash;
-<br>
+-----
 
 # HWoW PQR 1.0.5
 + **Released Druid Moonkin Profile**;
@@ -235,7 +237,7 @@
   + Specific commands:
     + Hold Left Shift for enter Tree of Life form;
     + Hold Left Alt for use Tranquil;
-<br>
+-----
 
 # HWoW PQR 1.0.4.1
 + **Small improvements Death Knight Profiles**;
@@ -251,7 +253,7 @@
   + Specific commands:
     + Hold Left Shift for Volley;
     + Hold Left Alt for Multi-Shot;
-<br>
+-----
 
 # HWoW PQR 1.0.4
 + **Released Warrior DPS MultiSpec AOE and SOLO PvE Profile**;
@@ -260,12 +262,12 @@
   + Hold Left Shift for Multi-Shot;
   + Hold Right Shift for Volley;
   + Need more improvements for better performance of this profile;
-<br>
+-----
 
 # HWoW PQR 1.0.3.1
 + Small improvements Death Knight Profile;
 + Small improvements Warlock Profile;
-<br>
+-----
 
 # HWoW PQR 1.0.3
 - **Released Death Knight DPS MultiSpec PvE Profile**;
@@ -273,15 +275,15 @@
   + In both profiles you need to use the keyboard depending on the situations.
     + Hold Left Shift for Death and Decay
     + Hold Right Ctrl for Pestilence
-<br>
+-----
 
 # HWoW PQR 1.0.2
 - **Released Rogue DPS MultiSpec PvE Profile**;
-<br>
+-----
 
 # HWoW PQR 1.0.1
 - **Released Warlock DPS MultiSpec PvE Profile**;
-<br>
+-----
 
 # HWoW PQR 1.0.0
 - **Released PQR for Heroes WoW Private Server**;
