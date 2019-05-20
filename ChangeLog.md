@@ -1,7 +1,7 @@
 # HWoW PQR 1.1.5 (Final)
 + Now all profiles use Drums of the Wild only for Resist buff; (But not Druid)
 + Change Buff sripts for all classes;
-# Class Changes:
+### Class Changes:
 + **Druid**:
    + **Healing Profile**: some additional changes for better healing; Better healing on moving situations;
    + **Healing Profile**: fix problem with targeting enemy target for healing;
