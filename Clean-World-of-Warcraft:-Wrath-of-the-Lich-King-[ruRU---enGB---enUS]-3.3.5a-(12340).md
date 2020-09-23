@@ -29,4 +29,4 @@ In the new addition to the game World of Warcraft, developed by Blizzard Enterta
 • Added a folder with fonts which makes it possible to see the Cyrillic alphabet even when you are at enGB (English), enUS (English / USA) versions of clients;<br>
 • A program has been added to enable switching between servers and languages of the **WoWMultiserverLauncher** client. The maximum interface is simple, the program is convenient and will allow you to switch between English and Russian clients;
 
-# [DOWNLOAD](https://drive.google.com/uc?authuser=0&id=1GjH2nhFy2vjOjqPi8Bw4IoWlwuRiLiYk&export=download)
+# [DOWNLOAD](http://www.mediafire.com/file/2b6gmke6d1fk76t/World_of_Warcraft_Wrath_of_the_Lich_King_%255BP%255D_%255BRUS_%252B_ENG%25282%2529_RUS_%252B_ENG%25282%2529%255D_%25282004%2529_%25283.3.5a%2529_%255BPortable%255D_%255Brutracker-5894637%255D.torrent/file)
